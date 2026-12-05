@@ -4,11 +4,13 @@ from operator import mul
 
 B = open(0).read().strip()
 
+
 def bksp(input):
     if input > 9:
         return int(str(input)[:-1])
     else:
         return 0
+
 
 def octal(input):
     return int(format(input, "o"))
